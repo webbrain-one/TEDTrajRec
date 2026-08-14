@@ -1,3 +1,5 @@
+
+
 ## TedTrajRec
 
 ### About
@@ -36,8 +38,8 @@ The dataset has the following format:
     |____ valid_input.txt
     |____ valid_output.txt
   |____ test
-    |____ test_input.txt
-    |____ test_output.txt
+    |____ test_input_{sample_rate}.txt
+    |____ test_output_{sample_rate}.txt
   |____ traj_input.txt
   |____ traj_output.txt
 ```
@@ -48,10 +50,10 @@ Note that:
   trajectory.
 * The sample rate of input and output file for train and valid dataset in both raw GPS trajectory and map-matched
   trajectory need to be the same, as the down sampling process in done while obtaining training item.
-* The sample rate of test input and output file is different, i.e. `test_input.txt` contain low-sample raw GPS
-  trajectories and `test_output.txt` contain high-sample map-matched trajectories.
+* The sample rate of test input and output file is different, i.e. `test_input_{sample_rate}.txt` contains low-sample raw GPS
+  trajectories and `test_output_{sample_rate}.txt` contains high-sample map-matched trajectories.
 * `traj_input.txt` and `traj_output.txt` contain the whole dataset of raw GPS trajectory data and map-matched trajectory
-  respectively before beding divided into train, valid, and test dataset.
+  respectively before being divided into train, valid, and test dataset.
 
 ## Usage
 
